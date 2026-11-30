@@ -625,3 +625,4 @@ datetime_bst,day_of_week,session,city,season,aqi,pm25,pm10,temperature_c,humidit
 2026-11-29 07:07,Sunday,Morning,Dhaka,Post-monsoon,152,152,,30,20,2,,,No,1.44,No
 2026-11-29 22:52,Sunday,Night,Dhaka,Post-monsoon,152,152,,30,20,2,0.0,,No,1.44,No
 2026-11-30 03:39,Monday,Night,Dhaka,Post-monsoon,152,152,,30,20,2,0.0,,No,1.44,No
+2026-11-30 07:52,Monday,Morning,Dhaka,Post-monsoon,152,152,,30,20,2,0.0,,No,1.42,No
