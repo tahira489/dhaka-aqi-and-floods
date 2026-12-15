@@ -667,3 +667,4 @@ datetime_bst,day_of_week,session,city,season,aqi,pm25,pm10,temperature_c,humidit
 2026-12-14 14:56,Monday,Afternoon,Dhaka,Winter,152,152,,30,20,2,0.1,,No,1.6,No
 2026-12-15 10:51,Tuesday,Morning,Dhaka,Winter,152,152,,30,20,2,0.0,,No,2.39,No
 2026-12-15 17:18,Tuesday,Afternoon,Dhaka,Winter,152,152,,30,20,2,0.0,,No,2.39,No
+2026-12-15 20:56,Tuesday,Night,Dhaka,Winter,152,152,,30,20,2,0.0,,No,2.39,No
